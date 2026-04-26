@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260426134155XQROKY</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604261341552X6PER</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>CONCRECCIÓN CURRICULAR de la SdA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Alejandro Díaz Álvarez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777198228185</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1777198265870-mww3jljti</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Título. Descripción de la SdA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Título. Descripción de la SdA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777198265870-mww3jljti</odePageId>
+      <odeBlockId>block-1777198451919-35m26e6wt</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777198265870-mww3jljti</odePageId>
+          <odeBlockId>block-1777198451919-35m26e6wt</odeBlockId>
+          <odeIdeviceId>idevice-1777198451917-sc1n8hgiu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta situación de aprendizaje está diseñada para la etapa de Educación Secundaria Obligatoria, concretamente para el curso de 4º de ESO. Además, está enmarcada dentro de la materia de Matemáticas A, que depende del departamento de Matemáticas.</p>
+<p>Los agrupamientos pensados para esta situación de aprendizaje son los siguientes:</p>
+<ul>
+<li>Trabajo en pequeños grupos (3-4 personas): Durante la mayor parte del tiempo, las actividades están pensadas para la realización de trabajos en pequeños grupos.</li>
+<li>Trabajo en gran grupo: Para puestas en común, debates, explicaciones.</li>
+<li>Trabajo individual: Para reflexión, práctica o evaluación.</li>
+</ul>
+<p>La situación de aprendizaje se realizará en durante 9 sesiones, repartidas en 3 fases:</p>
+<ul>
+<li>FASE DE INTRODUCCIÓN:</li>
+</ul>
+<p>Sesión 1: Presentación del proyecto, introducción a los métodos de resolución de ecuaciones, formación de los grupos.</p>
+<p>Sesión 2:  Explicación detallada de los métodos, resolución de ejemplos en gran grupo, asignación de método a cada grupo</p>
+<p>Sesión 3: Trabajo cooperativo (procedimiento paso a paso, ejemplos resueltos, errores comunes)</p>
+<ul>
+<li>FASE DE CREACIÓN:</li>
+</ul>
+<p>Sesión 4: Diseño de la infografía (explicación sobre cómo realizar una infografía, diseño y contenidos mínimos a incluir)</p>
+<p>Sesión 5:  Finalización de la infografía e inicio del vídeo (guion, reparto de roles)</p>
+<p>Sesión 6: Grabación del vídeo</p>
+<p>Sesión 7: Edición del vídeo</p>
+<ul>
+<li>FASE DE PRESENTACIÓN Y EVALUACIÓN</li>
+</ul>
+<p>Sesiones 8 y 9: Exposiciones de la infografía y el vídeo, evaluación</p>
+<p>La organización espacial dependerá de la sesión y el trabajo que se este desarrollando, siendo alguna de las siguientes:</p>
+<ul>
+<li>Distribución en gran grupo: Para las explicaciones y ejemplos.</li>
+<li>Agrupación en mesas cooperativas: Para los trabajos en pequeños grupos</li>
+<li>Zona de grabación: Según lo plantee cada grupo.</li>
+<li>Espacio de exposición: Delante de la pantalla digital o el proyector, con el resto de la clase manteniendo la distribución de gran grupo.</li>
+</ul>
+<p>El alumnado desarrollará dos productos: una infografía sobre el método de resolución de sistemas de ecuaciones asignado, así como un vídeo que enseñe como utilizar dicho método. Para ello, utilizarán diversas herramientas. Por ejemplo, para la creación de la infografía podrán utilizar PowerPoint, Canva o alguna herramienta similar, mientras que para la realización y edición del vídeo utilizarán la herramienta que deseen, existiendo un gran abanico de opciones.<br /></p>
+<p><br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777198451917-sc1n8hgiu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta situación de aprendizaje está diseñada para la etapa de Educación Secundaria Obligatoria, concretamente para el curso de 4º de ESO. Además, está enmarcada dentro de la materia de Matemáticas A, que depende del departamento de Matemáticas.</p>\n<p>Los agrupamientos pensados para esta situación de aprendizaje son los siguientes:</p>\n<ul>\n<li>Trabajo en pequeños grupos (3-4 personas): Durante la mayor parte del tiempo, las actividades están pensadas para la realización de trabajos en pequeños grupos.</li>\n<li>Trabajo en gran grupo: Para puestas en común, debates, explicaciones.</li>\n<li>Trabajo individual: Para reflexión, práctica o evaluación.</li>\n</ul>\n<p>La situación de aprendizaje se realizará en durante 9 sesiones, repartidas en 3 fases:</p>\n<ul>\n<li>FASE DE INTRODUCCIÓN:</li>\n</ul>\n<p>Sesión 1: Presentación del proyecto, introducción a los métodos de resolución de ecuaciones, formación de los grupos.</p>\n<p>Sesión 2:  Explicación detallada de los métodos, resolución de ejemplos en gran grupo, asignación de método a cada grupo</p>\n<p>Sesión 3: Trabajo cooperativo (procedimiento paso a paso, ejemplos resueltos, errores comunes)</p>\n<ul>\n<li>FASE DE CREACIÓN:</li>\n</ul>\n<p>Sesión 4: Diseño de la infografía (explicación sobre cómo realizar una infografía, diseño y contenidos mínimos a incluir)</p>\n<p>Sesión 5:  Finalización de la infografía e inicio del vídeo (guion, reparto de roles)</p>\n<p>Sesión 6: Grabación del vídeo</p>\n<p>Sesión 7: Edición del vídeo</p>\n<ul>\n<li>FASE DE PRESENTACIÓN Y EVALUACIÓN</li>\n</ul>\n<p>Sesiones 8 y 9: Exposiciones de la infografía y el vídeo, evaluación</p>\n<p>La organización espacial dependerá de la sesión y el trabajo que se este desarrollando, siendo alguna de las siguientes:</p>\n<ul>\n<li>Distribución en gran grupo: Para las explicaciones y ejemplos.</li>\n<li>Agrupación en mesas cooperativas: Para los trabajos en pequeños grupos</li>\n<li>Zona de grabación: Según lo plantee cada grupo.</li>\n<li>Espacio de exposición: Delante de la pantalla digital o el proyector, con el resto de la clase manteniendo la distribución de gran grupo.</li>\n</ul>\n<p>El alumnado desarrollará dos productos: una infografía sobre el método de resolución de sistemas de ecuaciones asignado, así como un vídeo que enseñe como utilizar dicho método. Para ello, utilizarán diversas herramientas. Por ejemplo, para la creación de la infografía podrán utilizar PowerPoint, Canva o alguna herramienta similar, mientras que para la realización y edición del vídeo utilizarán la herramienta que deseen, existiendo un gran abanico de opciones.<br /></p>\n<p><br /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777198297511-htluaeo8j</odePageId>
+  <odeParentPageId>page-1777198265870-mww3jljti</odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777198297511-htluaeo8j</odePageId>
+      <odeBlockId>block-1777200812714-38rv0oidl</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777198297511-htluaeo8j</odePageId>
+          <odeBlockId>block-1777200812714-38rv0oidl</odeBlockId>
+          <odeIdeviceId>idevice-1777200812710-ghomy56jk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El desarrollo de esta Situación de Aprendizaje en la materia de Matemáticas A de 4º de ESO se justifica por la necesidad de promover un aprendizaje significativo, competencial y adaptado a la diversidad del alumnado, en línea con los principios del Diseño Universal para el Aprendizaje. A través del estudio de los distintos métodos de resolución de sistemas de ecuaciones, además de adquirir conocimientos matemáticos, también los aplica en un contexto digital mediante la elaboración de una infografía y un vídeo explicativo. Esto favorece la comprensión  de los contenidos al implicar procesos de análisis, síntesis y transferencia.</p>
+<p>El impacto esperado de esta actividad es diverso. En primer lugar, se pretende mejorar la competencia matemática del alumnado mediante el dominio de los diferentes procedimientos de resolución y la capacidad de seleccionar el más adecuado en función del problema. Por otro, se fomenta el desarrollo de la competencia digital y comunicativa, al requerir la creación de productos multimedia y la exposición oral de los mismos. Asimismo, el trabajo en pequeños grupos impulsa habilidades sociales como la cooperación, la responsabilidad y la toma de decisiones, aspectos fundamentales para el aprendizaje a lo largo de la etapa educativa.</p>
+<p>Además, esta propuesta didáctica se alinea con los retos del siglo XXI, tales como el pensamiento crítico, la resolución de problemas complejos, la creatividad y la alfabetización digital. El alumnado toma un papel activo en su aprendizaje, alejándose de metodologías tradicionales pasivas y acercándose a dinámicas más participativas y colaborativas que se asemejan a los entornos profesionales reales.</p>
+<p>En relación con los Objetivos de Desarrollo Sostenible (ODS), esta actividad contribuye especialmente al ODS 4: Educación de calidad, al garantizar una educación inclusiva, equitativa y de calidad, promoviendo oportunidades de aprendizaje para todo el alumnado. Asimismo, se vincula con el ODS 9: Industria, innovación e infraestructura, al fomentar el uso de herramientas digitales y la creación de contenidos, y con el ODS 17: Alianzas para lograr los objetivos, a través del trabajo cooperativo y la construcción conjunta del conocimiento.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777200812710-ghomy56jk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El desarrollo de esta Situación de Aprendizaje en la materia de Matemáticas A de 4º de ESO se justifica por la necesidad de promover un aprendizaje significativo, competencial y adaptado a la diversidad del alumnado, en línea con los principios del Diseño Universal para el Aprendizaje. A través del estudio de los distintos métodos de resolución de sistemas de ecuaciones, además de adquirir conocimientos matemáticos, también los aplica en un contexto digital mediante la elaboración de una infografía y un vídeo explicativo. Esto favorece la comprensión  de los contenidos al implicar procesos de análisis, síntesis y transferencia.</p>\n<p>El impacto esperado de esta actividad es diverso. En primer lugar, se pretende mejorar la competencia matemática del alumnado mediante el dominio de los diferentes procedimientos de resolución y la capacidad de seleccionar el más adecuado en función del problema. Por otro, se fomenta el desarrollo de la competencia digital y comunicativa, al requerir la creación de productos multimedia y la exposición oral de los mismos. Asimismo, el trabajo en pequeños grupos impulsa habilidades sociales como la cooperación, la responsabilidad y la toma de decisiones, aspectos fundamentales para el aprendizaje a lo largo de la etapa educativa.</p>\n<p>Además, esta propuesta didáctica se alinea con los retos del siglo XXI, tales como el pensamiento crítico, la resolución de problemas complejos, la creatividad y la alfabetización digital. El alumnado toma un papel activo en su aprendizaje, alejándose de metodologías tradicionales pasivas y acercándose a dinámicas más participativas y colaborativas que se asemejan a los entornos profesionales reales.</p>\n<p>En relación con los Objetivos de Desarrollo Sostenible (ODS), esta actividad contribuye especialmente al ODS 4: Educación de calidad, al garantizar una educación inclusiva, equitativa y de calidad, promoviendo oportunidades de aprendizaje para todo el alumnado. Asimismo, se vincula con el ODS 9: Industria, innovación e infraestructura, al fomentar el uso de herramientas digitales y la creación de contenidos, y con el ODS 17: Alianzas para lograr los objetivos, a través del trabajo cooperativo y la construcción conjunta del conocimiento.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777198315617-910myhk2l</odePageId>
+  <odeParentPageId>page-1777198265870-mww3jljti</odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777198315617-910myhk2l</odePageId>
+      <odeBlockId>block-1777201351899-fgg8e4ta8</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777198315617-910myhk2l</odePageId>
+          <odeBlockId>block-1777201351899-fgg8e4ta8</odeBlockId>
+          <odeIdeviceId>idevice-1777201351896-5hlkobxkf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>COMPETENCIAS CLAVE (Perfil de salida)</li>
+</ul>
+<p>Esta situación de aprendizaje contribuye al desarrollo de las competencias clave establecidas en el perfil de salida del alumnado, especialmente:</p>
+<p>- Competencia matemática y competencia en ciencia, tecnología e ingeniería (STEM): modelización y resolución de sistemas de ecuaciones, razonamiento algebraico y toma de decisiones.<br />- Competencia digital (CD): creación de contenidos digitales (infografía y vídeo) de forma crítica y responsable.<br />- Competencia en comunicación lingüística (CCL): uso del lenguaje matemático en explicaciones orales y escritas.<br />- Competencia personal, social y de aprender a aprender (CPSAA): autorregulación del aprendizaje, trabajo cooperativo y reflexión.<br />- Competencia ciudadana (CC): participación activa, respeto y colaboración.<br />- Competencia emprendedora (CE): planificación, iniciativa y creatividad en la elaboración de productos.<br />- Competencia en conciencia y expresión culturales (CCEC): diseño visual y comunicación creativa.</p>
+<ul>
+<li>COMPETENCIAS ESPECÍFICAS (Matemáticas A - 4º ESO)</li>
+</ul>
+<p>Esta situación de aprendizaje se vincula especialmente con las siguientes competencias específicas de la materia:</p>
+<p>- Interpretar, modelizar y resolver problemas de la vida cotidiana y del ámbito matemático utilizando herramientas algebraicas (CE1), entre ellas los sistemas de ecuaciones lineales.<br />- Aplicar diferentes estrategias y procedimientos matemáticos (CE2), seleccionando el método más adecuado y valorando la eficacia de los resultados obtenidos.<br />- Analizar y representar relaciones matemáticas (CE3), utilizando distintos registros (algebraico, gráfico, verbal), interpretando la información obtenida.<br />- Comunicar y argumentar el proceso de resolución de problemas (CE4), utilizando un lenguaje matemático adecuado y diferentes formatos de representación.<br />- Desarrollar actitudes propias del quehacer matemático (CE5), como la perseverancia, la precisión, la reflexión crítica y el trabajo colaborativo.</p>
+<ul>
+<li>SABERES BÁSICOS</li>
+</ul>
+<p>Dentro del currículo, esta situación de aprendizaje se enmarca principalmente en el bloque de sentido algebraico y se concreta en:</p>
+<ol>
+<li>Sistemas de ecuaciones lineales: Resolución de sistemas de dos ecuaciones con dos incógnitas, métodos de resolución (sustitución, igualación, reducción y representación gráfica), clasificación de sistemas según sus soluciones.</li>
+<li>Modelización y resolución de problemas: Planteamiento de sistemas a partir de situaciones contextualizadas, interpretación de soluciones en el contexto del problema.</li>
+<li>Representación y comunicación: Uso de diferentes registros (gráfico, algebraico, verbal), explicación de procedimientos y resultados con rigor.</li>
+<li>Competencia digital aplicada a las matemáticas: Uso de herramientas digitales para representar, explicar y comunicar contenidos.</li>
+<li>Trabajo cooperativo y estrategias de aprendizaje: Organización del trabajo en grupo, desarrollo de habilidades sociales y de autorregulación.</li>
+</ol>
+<ul>
+<li>CRITERIOS DE EVALUACIÓN</li>
+</ul>
+<p>En relación con las competencias específicas, se trabajan los siguientes criterios de evaluación del:</p>
+<ol>
+<li>Resolver sistemas de ecuaciones lineales, utilizando distintos métodos de forma correcta y valorando la coherencia de las soluciones obtenidas. (CE1, CE2)</li>
+<li>Plantear sistemas de ecuaciones a partir de situaciones problemáticas, interpretando adecuadamente las variables y relaciones. (CE1)</li>
+<li>Seleccionar y aplicar el método de resolución más adecuado, justificando el procedimiento seguido. (CE2)</li>
+<li>Representar gráficamente sistemas de ecuaciones e interpretar el significado de sus soluciones. (CE3)</li>
+<li>Comunicar el proceso de resolución y los resultados, utilizando lenguaje matemático preciso y diferentes formatos (oral, escrito y digital). (CE4)</li>
+<li>Elaborar producciones propias (infografía y vídeo) que integren contenidos matemáticos de forma clara, estructurada y creativa. (CE4, CE5)</li>
+<li>Participar activamente en el trabajo cooperativo, mostrando responsabilidad, respeto y capacidad de organización. (CE5)</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777201351896-5hlkobxkf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>COMPETENCIAS CLAVE (Perfil de salida)</li>\n</ul>\n<p>Esta situación de aprendizaje contribuye al desarrollo de las competencias clave establecidas en el perfil de salida del alumnado, especialmente:</p>\n<p>- Competencia matemática y competencia en ciencia, tecnología e ingeniería (STEM): modelización y resolución de sistemas de ecuaciones, razonamiento algebraico y toma de decisiones.<br />- Competencia digital (CD): creación de contenidos digitales (infografía y vídeo) de forma crítica y responsable.<br />- Competencia en comunicación lingüística (CCL): uso del lenguaje matemático en explicaciones orales y escritas.<br />- Competencia personal, social y de aprender a aprender (CPSAA): autorregulación del aprendizaje, trabajo cooperativo y reflexión.<br />- Competencia ciudadana (CC): participación activa, respeto y colaboración.<br />- Competencia emprendedora (CE): planificación, iniciativa y creatividad en la elaboración de productos.<br />- Competencia en conciencia y expresión culturales (CCEC): diseño visual y comunicación creativa.</p>\n<ul>\n<li>COMPETENCIAS ESPECÍFICAS (Matemáticas A - 4º ESO)</li>\n</ul>\n<p>Esta situación de aprendizaje se vincula especialmente con las siguientes competencias específicas de la materia:</p>\n<p>- Interpretar, modelizar y resolver problemas de la vida cotidiana y del ámbito matemático utilizando herramientas algebraicas (CE1), entre ellas los sistemas de ecuaciones lineales.<br />- Aplicar diferentes estrategias y procedimientos matemáticos (CE2), seleccionando el método más adecuado y valorando la eficacia de los resultados obtenidos.<br />- Analizar y representar relaciones matemáticas (CE3), utilizando distintos registros (algebraico, gráfico, verbal), interpretando la información obtenida.<br />- Comunicar y argumentar el proceso de resolución de problemas (CE4), utilizando un lenguaje matemático adecuado y diferentes formatos de representación.<br />- Desarrollar actitudes propias del quehacer matemático (CE5), como la perseverancia, la precisión, la reflexión crítica y el trabajo colaborativo.</p>\n<ul>\n<li>SABERES BÁSICOS</li>\n</ul>\n<p>Dentro del currículo, esta situación de aprendizaje se enmarca principalmente en el bloque de sentido algebraico y se concreta en:</p>\n<ol>\n<li>Sistemas de ecuaciones lineales: Resolución de sistemas de dos ecuaciones con dos incógnitas, métodos de resolución (sustitución, igualación, reducción y representación gráfica), clasificación de sistemas según sus soluciones.</li>\n<li>Modelización y resolución de problemas: Planteamiento de sistemas a partir de situaciones contextualizadas, interpretación de soluciones en el contexto del problema.</li>\n<li>Representación y comunicación: Uso de diferentes registros (gráfico, algebraico, verbal), explicación de procedimientos y resultados con rigor.</li>\n<li>Competencia digital aplicada a las matemáticas: Uso de herramientas digitales para representar, explicar y comunicar contenidos.</li>\n<li>Trabajo cooperativo y estrategias de aprendizaje: Organización del trabajo en grupo, desarrollo de habilidades sociales y de autorregulación.</li>\n</ol>\n<ul>\n<li>CRITERIOS DE EVALUACIÓN</li>\n</ul>\n<p>En relación con las competencias específicas, se trabajan los siguientes criterios de evaluación del:</p>\n<ol>\n<li>Resolver sistemas de ecuaciones lineales, utilizando distintos métodos de forma correcta y valorando la coherencia de las soluciones obtenidas. (CE1, CE2)</li>\n<li>Plantear sistemas de ecuaciones a partir de situaciones problemáticas, interpretando adecuadamente las variables y relaciones. (CE1)</li>\n<li>Seleccionar y aplicar el método de resolución más adecuado, justificando el procedimiento seguido. (CE2)</li>\n<li>Representar gráficamente sistemas de ecuaciones e interpretar el significado de sus soluciones. (CE3)</li>\n<li>Comunicar el proceso de resolución y los resultados, utilizando lenguaje matemático preciso y diferentes formatos (oral, escrito y digital). (CE4)</li>\n<li>Elaborar producciones propias (infografía y vídeo) que integren contenidos matemáticos de forma clara, estructurada y creativa. (CE4, CE5)</li>\n<li>Participar activamente en el trabajo cooperativo, mostrando responsabilidad, respeto y capacidad de organización. (CE5)</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777198334363-3peq4f81s</odePageId>
+  <odeParentPageId>page-1777198265870-mww3jljti</odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777198334363-3peq4f81s</odePageId>
+      <odeBlockId>block-1777202024222-4gq715pnd</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777198334363-3peq4f81s</odePageId>
+          <odeBlockId>block-1777202024222-4gq715pnd</odeBlockId>
+          <odeIdeviceId>idevice-1777202024219-ltomequ8f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La presente Situación de Aprendizaje se fundamenta en un enfoque metodológico activo, centrado en el alumnado y alineado con los principios del Diseño Universal para el Aprendizaje, favoreciendo la participación, la inclusión y el desarrollo competencial. En este sentido, se integran diversas metodologías activas que se complementan entre sí:</p>
+<p> <br /><strong>Aprendizaje Basado en Proyectos (ABP)</strong></p>
+<p>El eje vertebrador de la propuesta es el Aprendizaje Basado en Proyectos (ABP), ya que el alumnado trabaja durante varias sesiones en la elaboración de dos productos finales: una infografía y un vídeo explicativo sobre los métodos de resolución de sistemas de ecuaciones.</p>
+<p>Se parte de un reto significativo: explicar de forma clara y visual distintos métodos matemáticos. El alumnado investiga, selecciona información y la transforma en productos propios. Se fomenta la autonomía, la toma de decisiones y la responsabilidad.<br /> <br /><strong>Aprendizaje cooperativo</strong><br />El trabajo se organiza en pequeños grupos (3-4 alumnos), lo que permite aplicar estructuras propias del aprendizaje cooperativo:</p>
+<p>- Interdependencia positiva: todos los miembros contribuyen al producto final.</p>
+<p>-Responsabilidad individual y grupal.</p>
+<p>-Roles definidos (coordinador, portavoz, etc.).</p>
+<p>-Desarrollo de habilidades sociales y resolución de conflictos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777202024219-ltomequ8f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente Situación de Aprendizaje se fundamenta en un enfoque metodológico activo, centrado en el alumnado y alineado con los principios del Diseño Universal para el Aprendizaje, favoreciendo la participación, la inclusión y el desarrollo competencial. En este sentido, se integran diversas metodologías activas que se complementan entre sí:</p>\n<p> <br /><strong>Aprendizaje Basado en Proyectos (ABP)</strong></p>\n<p>El eje vertebrador de la propuesta es el Aprendizaje Basado en Proyectos (ABP), ya que el alumnado trabaja durante varias sesiones en la elaboración de dos productos finales: una infografía y un vídeo explicativo sobre los métodos de resolución de sistemas de ecuaciones.</p>\n<p>Se parte de un reto significativo: explicar de forma clara y visual distintos métodos matemáticos. El alumnado investiga, selecciona información y la transforma en productos propios. Se fomenta la autonomía, la toma de decisiones y la responsabilidad.<br /> <br /><strong>Aprendizaje cooperativo</strong><br />El trabajo se organiza en pequeños grupos (3-4 alumnos), lo que permite aplicar estructuras propias del aprendizaje cooperativo:</p>\n<p>- Interdependencia positiva: todos los miembros contribuyen al producto final.</p>\n<p>-Responsabilidad individual y grupal.</p>\n<p>-Roles definidos (coordinador, portavoz, etc.).</p>\n<p>-Desarrollo de habilidades sociales y resolución de conflictos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777198364667-525t562yp</odePageId>
+  <odeParentPageId>page-1777198265870-mww3jljti</odeParentPageId>
+  <pageName>4.Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4.Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777198364667-525t562yp</odePageId>
+      <odeBlockId>block-1777202395923-5v2yd17ym</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777198364667-525t562yp</odePageId>
+          <odeBlockId>block-1777202395923-5v2yd17ym</odeBlockId>
+          <odeIdeviceId>idevice-1777202395921-ut1jx0vgm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La presente situación de aprendizaje se integra de manera coherente en los distintos planes y programas del centro educativo, contribuyendo a su desarrollo y reforzando un enfoque global e interdisciplinar del proceso de enseñanza-aprendizaje.</p>
+<p> <br /><strong>Plan de Lectura, Escritura e Investigación (PLEI)</strong><br /></p>
+<p>Esta propuesta contribuye al Plan de Lectura, Escritura e Investigación (PLEI) mediante:</p>
+<p>- La búsqueda, selección y comprensión de información sobre los métodos de resolución de sistemas de ecuaciones.</p>
+<p>- La elaboración de textos expositivos en la infografía, donde el alumnado debe sintetizar y organizar la información de forma clara.</p>
+<p>- El desarrollo de la competencia comunicativa, tanto escrita como oral, especialmente en la explicación del vídeo.<br /><br /></p>
+<p> <br /><strong>Plan de Atención a la Diversidad (PAD)</strong><br /></p>
+<p>La situación de aprendizaje se alinea con el Plan de Atención a la Diversidad (PAD) al incorporar medidas inclusivas basadas en el enfoque del Diseño Universal para el Aprendizaje:</p>
+<p>- Diversificación de tareas y productos (infografía y vídeo), permitiendo distintas formas de expresión del aprendizaje.</p>
+<p>- Agrupamientos flexibles y cooperativos, que facilitan el apoyo entre iguales.<br />Andamiaje docente y seguimiento personalizado.</p>
+<p>- Adaptación a distintos ritmos de aprendizaje mediante fases diferenciadas (explicación, práctica, creación).<br /> <br /><strong>Programa de Diversificación Curricular (PDC)</strong></p>
+<p>En caso de alumnado adscrito al Programa de Diversificación Curricular (PDC), esta situación:</p>
+<p>- Permite un enfoque más práctico y aplicado de los contenidos matemáticos.</p>
+<p>- Facilita la comprensión a través de recursos visuales y audiovisuales.<br /></p>
+<p>- Prioriza el aprendizaje competencial frente a la memorización mecánica.<br />Favorece la motivación al trabajar con productos significativos.<br /> <br /><strong>Plan de Competencia Digital del Centro</strong><br /></p>
+<p>La actividad contribuye directamente al desarrollo del plan digital del centro:</p>
+<p>- Uso de herramientas para la creación de contenidos digitales (infografías y vídeos).</p>
+<p>- Desarrollo de la competencia digital del alumnado (búsqueda de información, edición, comunicación).</p>
+<p>- Uso responsable y crítico de la tecnología.<br /> <br /><strong>Plan de Acción Tutorial (PAT)</strong><br /></p>
+<p>Desde el Plan de Acción Tutorial (PAT), esta propuesta favorece:</p>
+<p>- El desarrollo de habilidades sociales (trabajo en equipo, escucha activa, respeto).</p>
+<p>- La resolución de conflictos dentro del grupo.</p>
+<p>- La autoevaluación y coevaluación, promoviendo la reflexión personal.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777202395921-ut1jx0vgm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente situación de aprendizaje se integra de manera coherente en los distintos planes y programas del centro educativo, contribuyendo a su desarrollo y reforzando un enfoque global e interdisciplinar del proceso de enseñanza-aprendizaje.</p>\n<p> <br /><strong>Plan de Lectura, Escritura e Investigación (PLEI)</strong><br /></p>\n<p>Esta propuesta contribuye al Plan de Lectura, Escritura e Investigación (PLEI) mediante:</p>\n<p>- La búsqueda, selección y comprensión de información sobre los métodos de resolución de sistemas de ecuaciones.</p>\n<p>- La elaboración de textos expositivos en la infografía, donde el alumnado debe sintetizar y organizar la información de forma clara.</p>\n<p>- El desarrollo de la competencia comunicativa, tanto escrita como oral, especialmente en la explicación del vídeo.<br /><br /></p>\n<p> <br /><strong>Plan de Atención a la Diversidad (PAD)</strong><br /></p>\n<p>La situación de aprendizaje se alinea con el Plan de Atención a la Diversidad (PAD) al incorporar medidas inclusivas basadas en el enfoque del Diseño Universal para el Aprendizaje:</p>\n<p>- Diversificación de tareas y productos (infografía y vídeo), permitiendo distintas formas de expresión del aprendizaje.</p>\n<p>- Agrupamientos flexibles y cooperativos, que facilitan el apoyo entre iguales.<br />Andamiaje docente y seguimiento personalizado.</p>\n<p>- Adaptación a distintos ritmos de aprendizaje mediante fases diferenciadas (explicación, práctica, creación).<br /> <br /><strong>Programa de Diversificación Curricular (PDC)</strong></p>\n<p>En caso de alumnado adscrito al Programa de Diversificación Curricular (PDC), esta situación:</p>\n<p>- Permite un enfoque más práctico y aplicado de los contenidos matemáticos.</p>\n<p>- Facilita la comprensión a través de recursos visuales y audiovisuales.<br /></p>\n<p>- Prioriza el aprendizaje competencial frente a la memorización mecánica.<br />Favorece la motivación al trabajar con productos significativos.<br /> <br /><strong>Plan de Competencia Digital del Centro</strong><br /></p>\n<p>La actividad contribuye directamente al desarrollo del plan digital del centro:</p>\n<p>- Uso de herramientas para la creación de contenidos digitales (infografías y vídeos).</p>\n<p>- Desarrollo de la competencia digital del alumnado (búsqueda de información, edición, comunicación).</p>\n<p>- Uso responsable y crítico de la tecnología.<br /> <br /><strong>Plan de Acción Tutorial (PAT)</strong><br /></p>\n<p>Desde el Plan de Acción Tutorial (PAT), esta propuesta favorece:</p>\n<p>- El desarrollo de habilidades sociales (trabajo en equipo, escucha activa, respeto).</p>\n<p>- La resolución de conflictos dentro del grupo.</p>\n<p>- La autoevaluación y coevaluación, promoviendo la reflexión personal.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777198385277-deqkwfdgv</odePageId>
+  <odeParentPageId>page-1777198265870-mww3jljti</odeParentPageId>
+  <pageName> 5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value> 5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777198385277-deqkwfdgv</odePageId>
+      <odeBlockId>block-1777203187807-f1ztifp30</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777198385277-deqkwfdgv</odePageId>
+          <odeBlockId>block-1777203187807-f1ztifp30</odeBlockId>
+          <odeIdeviceId>idevice-1777203187800-sdm8xsrwo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La situación de aprendizaje no tiene una relación directa con ninguna actividad complementaria o extraescolar, pero se plantean varias posibilidades:</p>
+<p>- Exposición en el centro :Difusión de las infografías en espacios comunes (pasillos, biblioteca), convirtiendo el aprendizaje en un producto útil para la comunidad educativa.</p>
+<p>- Participación en concursos o proyectos educativos: Presentación de los vídeos o infografías a concursos relacionados con la divulgación científica o la competencia digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777203187800-sdm8xsrwo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La situación de aprendizaje no tiene una relación directa con ninguna actividad complementaria o extraescolar, pero se plantean varias posibilidades:</p>\n<p>- Exposición en el centro :Difusión de las infografías en espacios comunes (pasillos, biblioteca), convirtiendo el aprendizaje en un producto útil para la comunidad educativa.</p>\n<p>- Participación en concursos o proyectos educativos: Presentación de los vídeos o infografías a concursos relacionados con la divulgación científica o la competencia digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777198417232-zfa87tdlg</odePageId>
+  <odeParentPageId>page-1777198265870-mww3jljti</odeParentPageId>
+  <pageName>6. Atribución y fichero descargable</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777198417232-zfa87tdlg</odePageId>
+      <odeBlockId>block-1777203542216-8nrhivqni</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777198417232-zfa87tdlg</odePageId>
+          <odeBlockId>block-1777203542216-8nrhivqni</odeBlockId>
+          <odeIdeviceId>idevice-1777203542213-ic5xxhpl7</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">CONCRECCIÓN CURRICULAR de la SdA</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Alejandro Díaz Álvarez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
